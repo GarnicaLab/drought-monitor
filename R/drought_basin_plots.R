@@ -1,5 +1,5 @@
 # ============================================================================
-#  Garnica Lab -- drought tracking for the Washington Columbia Basin
+#  WSU Potato Pathology Lab -- drought tracking for the Washington Columbia Basin
 #  potato-producing counties
 # ----------------------------------------------------------------------------
 #  Statewide USDM numbers are diluted by the Cascades and the wet west side.
@@ -192,7 +192,7 @@ theme_lab <- function(base = 13) {
 CAPTION <- paste0(
   "Counties included: ", paste(sort(unname(COUNTIES)), collapse = ", "), ".\n",
   "Data: U.S. Drought Monitor, a joint product of the National Drought ",
-  "Mitigation Center (UNL), USDA, and NOAA. Figure: Garnica Lab, WSU."
+  "Mitigation Center (UNL), USDA, and NOAA. Figure: Vinicius Garnica, Ph.D."
 )
 
 save_png <- function(p, file) {
